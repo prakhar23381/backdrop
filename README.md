@@ -2,11 +2,11 @@
 
 A macOS menu-bar app that turns any web page that animates into your **desktop wallpaper, screen saver and lock screen** at once, and switches all three with one click.
 
-| [Shoreline](https://github.com/prakhar23381/glyphscapes/tree/main/shoreline) | [Skyline](https://github.com/prakhar23381/glyphscapes/tree/main/skyline) |
-| --- | --- |
-| ![Shoreline](https://raw.githubusercontent.com/prakhar23381/glyphscapes/main/shoreline/preview.gif) | ![Skyline](https://raw.githubusercontent.com/prakhar23381/glyphscapes/main/skyline/preview.gif) |
+| [Shoreline](https://github.com/prakhar23381/glyphscapes/tree/main/shoreline) | [Skyline](https://github.com/prakhar23381/glyphscapes/tree/main/skyline) | [Ginkgo](https://github.com/prakhar23381/glyphscapes/tree/main/ginkgo) |
+| --- | --- | --- |
+| ![Shoreline](https://raw.githubusercontent.com/prakhar23381/glyphscapes/main/shoreline/preview.gif) | ![Skyline](https://raw.githubusercontent.com/prakhar23381/glyphscapes/main/skyline/preview.gif) | ![Ginkgo](https://raw.githubusercontent.com/prakhar23381/glyphscapes/main/ginkgo/preview.gif) |
 
-*Two wallpapers from [glyphscapes](https://github.com/prakhar23381/glyphscapes), running through Backdrop.*
+*Three wallpapers from [glyphscapes](https://github.com/prakhar23381/glyphscapes), running through Backdrop.*
 
 A wallpaper is just a folder with an `index.html` that draws something moving (canvas, WebGL, SVG, anything driven by `requestAnimationFrame`). Put the folder in a watched directory and it shows up in the menu. Your pages don't need any special code.
 
